@@ -10,7 +10,7 @@ I specialize in:
 ## 📁 Featured Projects
 - Sales Performance Data Analysis (SQL + Tableau)
 - Statistical Analysis on NBCC Students Retention Rate for targeted student enrollment various programs (R)
-- •	Integrated data from different sources (Excel, CRM system) to ensure a comprehensive overview of key metrics.
+- Integrated data from different sources (Excel, CRM system) to ensure a comprehensive overview of key metrics.
 
 ## 📫 Contact Me
 - LinkedIn: (www.linkedin.com/in/chidiebereokere)
