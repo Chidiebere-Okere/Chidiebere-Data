@@ -1,17 +1,82 @@
-# Chidiebere-Data
-Data Analyst| SQL| Tableau| R| Systems Analyst
-I specialize in:
-- SQL (Joins, Aggregations, Data Cleaning)
-- R Programming
-- Tableau Dashboards
-- Data Visualization
-- Statistical Analysis
+<!-- Banner -->
 
-## 📁 Featured Projects
-- Sales Performance Data Analysis (SQL + Tableau)
-- Statistical Analysis on NBCC Students Retention Rate for targeted student enrollment various programs (R)
-- Integrated data from different sources (Excel, CRM system) to ensure a comprehensive overview of key metrics.
+<h1 align="center" style="color:#2E86C1;">Hi 👋, I'm Chidiebere Okere</h1>
+<h3 align="center" style="color:#28B463;">Data Analyst | SQL | Tableau | R | Systems Analyst</h3>
 
-## 📫 Contact Me
-- LinkedIn: (www.linkedin.com/in/chidiebereokere)
-- Email: (chidinoel@yahoo.com)
+<p align="center">
+Turning data into actionable insights for better business decisions.
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+* 📊 Passionate **Data Analyst focused on business insights**
+* 📈 Skilled in **SQL, Tableau, R, and Data Visualization**
+* 🧹 Experienced in **data cleaning, transformation, and analysis**
+* 📉 I enjoy transforming **raw data into meaningful dashboards**
+* 🌎 Based in **Canada**
+
+---
+
+## 🛠 Skills & Tools
+
+![SQL](https://img.shields.io/badge/SQL-Data%20Analysis-blue)
+![R](https://img.shields.io/badge/R-Programming-276DC3)
+![Tableau](https://img.shields.io/badge/Tableau-Dashboard-orange)
+![Excel](https://img.shields.io/badge/Excel-Data%20Analysis-green)
+![Data Visualization](https://img.shields.io/badge/Data%20Visualization-Analytics-purple)
+
+---
+
+## 📊 Featured Projects
+
+### 📈 Sales Performance Analysis
+
+**Tools:** SQL + Tableau
+
+* Analyzed sales performance using SQL queries
+* Built Tableau dashboards to visualize revenue trends
+* Provided insights on top-performing products and regions
+
+---
+
+### 🎓 NBCC Student Retention Analysis
+
+**Tools:** R Programming
+
+* Performed statistical analysis on student retention rates
+* Identified factors affecting retention
+* Generated visual reports to support enrollment strategies
+
+---
+
+### 🔗 Data Integration Project
+
+**Tools:** Excel + CRM Systems
+
+* Integrated data from multiple sources
+* Cleaned and transformed datasets
+* Delivered a unified dashboard for key performance metrics
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=Chidiebere-Data&show_icons=true&theme=default"/>
+</p>
+
+---
+
+## 📫 Connect With Me
+
+* 🔗 LinkedIn:
+  https://www.linkedin.com/in/chidiebereokere
+
+* 📧 Email:
+  [chidinoel@yahoo.com](mailto:chidinoel@yahoo.com)
+
+---
+
+⭐ *Always open to opportunities in Data Analytics, Business Intelligence, and Systems Analysis.*
