@@ -15,7 +15,7 @@ Turning data into actionable insights for better business decisions.
 * 📈 Skilled in **SQL, Power BI, Tableau, and R**
 * 🧹 Experienced in **data cleaning, transformation, and analysis**
 * 📉 I enjoy transforming **raw data into meaningful dashboards**
-* 🌎 Based in **Canada**
+* 🌎 Based in **Manitoba Canada**
 
 ---
 
