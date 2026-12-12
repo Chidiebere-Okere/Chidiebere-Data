@@ -31,13 +31,14 @@ Turning data into actionable insights for better business decisions.
 
 ## 📊 Featured Projects
 
-### 📈 Sales Performance Analysis
+### 📈 Data Professional Survey Breakdown Analysis
 
-**Tools:** SQL + Tableau
+**Tools:** Power BI
 
-* Analyzed sales performance using SQL queries
-* Built Tableau dashboards to visualize revenue trends
-* Provided insights on top-performing products and regions
+ 
+* Analyzed data professional survey responses to identify salary trends, programming language preferences, career demographics, and job satisfaction levels.
+* Developed interactive Tableau dashboards to visualize industry demographics, compare compensation patterns, and highlight technology preferences and workforce trends.
+* Presented actionable insights into career development, salary distribution, technology adoption, and overall job satisfaction to support data-driven decision-making.
 
 ---
 
