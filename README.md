@@ -1,7 +1,7 @@
 <!-- Banner -->
 
 <h1 align="center" style="color:#2E86C1;">Hi 👋, I'm Chidiebere Okere</h1>
-<h3 align="center" style="color:#28B463;">Data Analyst | SQL | Power BI| Tableau | Excel| R | Infrastructure Support Analyst</h3>
+<h3 align="center" style="color:#28B463;">Data Analyst | SQL | Power BI| Tableau | Excel| R | Systems Analyst</h3>
 
 <p align="center">
 Turning data into actionable insights for better business decisions.
