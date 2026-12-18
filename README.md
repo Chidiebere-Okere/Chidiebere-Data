@@ -52,13 +52,13 @@ Turning data into actionable insights for better business decisions.
 
 ---
 
-### 🔗 Data Integration Project
+### 🔗 Airbnb Listing Analysis
 
-**Tools:** Excel + CRM Systems
+**Tools:** Tableau
 
-* Integrated data from multiple sources
 * Cleaned and transformed datasets
 * Delivered a unified dashboard for key performance metrics
+* Uncovered insights into property prices, availability, location performance, and customer booking trends.
 
 ---
 
